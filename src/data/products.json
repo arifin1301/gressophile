@@ -1,0 +1,125 @@
+[
+    {
+        "id": 1,
+        "title": "Ivory Lace Corset",
+        "price": "Rp 1.800.000",
+        "priceValue": 1800000,
+        "category": "Corsets",
+        "inStock": true,
+        "imgFront": "/images/corset.png",
+        "delay": "0.1s"
+    },
+    {
+        "id": 2,
+        "title": "Rose Satin Dress",
+        "price": "Rp 2.750.000",
+        "priceValue": 2750000,
+        "category": "Dresses",
+        "inStock": true,
+        "imgFront": "/images/dress.png",
+        "delay": "0.2s"
+    },
+    {
+        "id": 3,
+        "title": "Midnight Velvet Bustier",
+        "price": "Rp 1.650.000",
+        "priceValue": 1650000,
+        "category": "Corsets",
+        "inStock": false,
+        "imgFront": "/images/bustier.png",
+        "delay": "0.3s",
+        "badge": "Sold Out"
+    },
+    {
+        "id": 4,
+        "title": "Classic White Blouse",
+        "price": "Rp 1.250.000",
+        "priceValue": 1250000,
+        "category": "Tops",
+        "inStock": true,
+        "imgFront": "/images/corset.png",
+        "delay": "0.4s"
+    },
+    {
+        "id": 5,
+        "title": "Emerald Evening Gown",
+        "price": "Rp 3.500.000",
+        "priceValue": 3500000,
+        "category": "Dresses",
+        "inStock": true,
+        "imgFront": "/images/dress.png",
+        "delay": "0.1s"
+    },
+    {
+        "id": 6,
+        "title": "Scarlet Ribbon Corset",
+        "price": "Rp 2.100.000",
+        "priceValue": 2100000,
+        "category": "Corsets",
+        "inStock": true,
+        "imgFront": "/images/corset.png",
+        "delay": "0.2s"
+    },
+    {
+        "id": 7,
+        "title": "Victorian Pearl Top",
+        "price": "Rp 1.450.000",
+        "priceValue": 1450000,
+        "category": "Tops",
+        "inStock": false,
+        "imgFront": "/images/bustier.png",
+        "delay": "0.3s",
+        "badge": "Sold Out"
+    },
+    {
+        "id": 8,
+        "title": "Sapphire Silk Dress",
+        "price": "Rp 2.900.000",
+        "priceValue": 2900000,
+        "category": "Dresses",
+        "inStock": true,
+        "imgFront": "/images/dress.png",
+        "delay": "0.4s"
+    },
+    {
+        "id": 9,
+        "title": "Floral Summer Dress",
+        "price": "Rp 1.950.000",
+        "priceValue": 1950000,
+        "category": "Dresses",
+        "inStock": true,
+        "imgFront": "/images/dress.png",
+        "delay": "0.1s"
+    },
+    {
+        "id": 10,
+        "title": "Gothic Underbust Corset",
+        "price": "Rp 1.550.000",
+        "priceValue": 1550000,
+        "category": "Corsets",
+        "inStock": true,
+        "imgFront": "/images/corset.png",
+        "delay": "0.2s"
+    },
+    {
+        "id": 11,
+        "title": "Vintage Chiffon Blouse",
+        "price": "Rp 1.100.000",
+        "priceValue": 1100000,
+        "category": "Tops",
+        "inStock": true,
+        "imgFront": "/images/bustier.png",
+        "delay": "0.3s"
+    },
+    {
+        "id": 12,
+        "title": "Ruby Red Corset Dress",
+        "price": "Rp 3.200.000",
+        "priceValue": 3200000,
+        "category": "Dresses",
+        "inStock": false,
+        "imgFront": "/images/dress.png",
+        "delay": "0.4s",
+        "badge": "Sold Out"
+    }
+]
