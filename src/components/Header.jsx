@@ -22,10 +22,12 @@ const Header = () => {
             <div className="container header-container">
                 <div className="nav-left">
                     <nav>
-                        <Link href="/" to="/">HOME</Link>
-                        <Link href="/shop" to="/shop">SHOP</Link>
-                        <Link to="/shop">COLLECTIONS</Link>
-                        <a href="#">ABOUT</a>
+                        <ul className="nav-links">
+                            <li><Link to="/">HOME</Link></li>
+                            <li><Link to="/shop">SHOP</Link></li>
+                            <li><Link to="/shop">COLLECTIONS</Link></li>
+                            <li><a href="#about">ABOUT</a></li>
+                        </ul>
                     </nav>
                 </div>
                 
