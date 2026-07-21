@@ -1,7 +1,9 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useContext } from 'react';
 import productsData from '../data/products.json';
+import { CartContext } from '../context/CartContext';
 
 const ShopAll = () => {
+  const { addToCart } = useContext(CartContext);
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [inStockOnly, setInStockOnly] = useState(false);
   const [sortOrder, setSortOrder] = useState('featured');
@@ -120,7 +122,7 @@ const ShopAll = () => {
                 <div key={product.id} className="product-card">
                     <div className="product-image">
                         <img src={product.imgFront} alt={product.title} className="img-front" />
-                        <div className="add-to-cart">Add to Cart</div>
+                        <div className="add-to-cart" onClick={() => addToCart(product)}>Add to Cart</div>
                         {product.badge && <span className="badge">{product.badge}</span>}
                     </div>
                     <div className="product-info">

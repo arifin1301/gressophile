@@ -1,10 +1,14 @@
+import { useContext } from 'react';
 import { Link } from 'react-router-dom';
 import products from '../data/products.json';
+import { CartContext } from '../context/CartContext';
 
 // We will only show the first 4 products for the featured section
 const featuredProducts = products.slice(0, 4);
 
 const ProductGrid = () => {
+    const { addToCart } = useContext(CartContext);
+
     return (
         <section id="collection" className="products section-padding">
             <div className="container">
@@ -19,7 +23,7 @@ const ProductGrid = () => {
                             <div className="product-image">
                                 <img src={product.imgFront} alt={product.title} className="img-front" />
                                 {product.imgBack && <img src={product.imgBack} alt={`${product.title} Back`} className="img-back" />}
-                                <div className="add-to-cart">Add to Cart</div>
+                                <div className="add-to-cart" onClick={() => addToCart(product)}>Add to Cart</div>
                                 {product.badge && <span className="badge">{product.badge}</span>}
                             </div>
                             <div className="product-info">
